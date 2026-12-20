@@ -40,8 +40,8 @@
 \addtolength{\oddsidemargin}{-0.6in}
 \addtolength{\evensidemargin}{-0.5in}
 \addtolength{\textwidth}{1.19in}
-\addtolength{\topmargin}{-.7in}
-\addtolength{\textheight}{1.4in}
+\addtolength{\topmargin}{-.76in}
+\addtolength{\textheight}{1.48in}
 
 \urlstyle{same}
 
@@ -51,7 +51,7 @@
 
 % Sections formatting
 \titleformat{\section}{
-  \vspace{-4pt}\scshape\raggedright\large\bfseries
+  \vspace{-5pt}\scshape\raggedright\large\bfseries
 }{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
 
 % Ensure that generate pdf is machine readable/ATS parsable
@@ -61,7 +61,7 @@
 % Custom commands
 \newcommand{\resumeItem}[1]{
   \item\small{
-    {#1 \vspace{-2pt}}
+    {#1 \vspace{-2.5pt}}
   }
 }
 
@@ -101,7 +101,7 @@
 \newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
 \newcommand{\resumeItemListStart}{\begin{itemize}}
-\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-4pt}}
 
 %-------------------------------------------
 %%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -117,7 +117,7 @@
 
 \begin{center}
     {\Huge \scshape Daniel Duclos-Cavalcanti} \\ \vspace{1pt}
-    \textbf{\large{\scshape Computer Engineer}} \\ \vspace{1pt}
+    \textbf{\large{\scshape Computer Engineer $\cdot$ Distributed Systems and ML Systems}} \\ \vspace{1pt}
     % New York, New York \\ \vspace{1pt}
     \small 
     U.S. Citizen \hfill $|$ \hfill New York, NY \hfill $|$ \hfill
@@ -127,31 +127,29 @@
     \href{https://github.com/duclos-cavalcanti}{\underline{github/duclos-cavalcanti}}
 \end{center}
 
-% \section{Summary}
-% \small{
-% Creative thinker and problem-solver with a masters and bachelors in 
-% computer engineering from Germany. Today, I am in New York, 
-% collaborating on research with Dr.Sivaraman (NYU) on distributed 
-% low-latency networking on the cloud.
-% }
-
 \vspace{-12pt}
+%-----------SUMMARY-----------
+\section{Summary}
+    \small{Systems engineer with an M.Sc. in ECE and a SIGCOMM '25 paper in cloud networking. Builds Rust distributed systems, AWS/GCP infrastructure, CI benchmarks, and ML inference profiling across CPUs, GPUs, and edge TPUs.}
+
+\vspace{-2pt}
 %-----------EXPERIENCE-----------
-\vspace{-4pt}
+\vspace{-2pt}
 \section{Experience}
     \resumeSubHeadingListStart
         \resumeSubheading
             {Software Engineer II}{Mar 2025 -- Present}
             {Ripple}{New York, USA}
                 \resumeItemListStart
-                \resumeItem{One of \textbf{3} engineers building a complete \textbf{greenfield} managed-custody product: a \textbf{Rust} orchestration layer over Ripple Custody on \textbf{AWS Lambda}, \textbf{Step Functions}, \textbf{EventBridge}, \textbf{DynamoDB}, and \textbf{KMS} for tier-1/2 bank clients.}
-                \resumeItem{Owned the \textbf{actors}, \textbf{approvals}, and \textbf{domains} APIs: \textbf{casbin}-gated maker/checker \textbf{quorums}, per-actor \textbf{KMS} signing keys bound by \textbf{proof-of-possession}, and an \textbf{event-sourced}, cursor-paginated stream.}
-                \resumeItem{Built and managed scalable infrastructure using \textbf{AWS CDK}: \textbf{35 stacks}, $\sim$1,100 resources per environment, branch-scoped naming allowing concurrent \textbf{ephemeral environment} deployments with auto-tear-down.}
-                \resumeItem{Architected an \href{https://github.com/duclos-cavalcanti/armada}{\underline{agentic software factory}}: a spec-driven crew of agents that plan, implement, and merge features semi-autonomously, lifting delivery \textbf{$\sim$10$\times$} (\textbf{15}$\to$\textbf{155 MRs/mo}, peak \textbf{205}) across the product's \textbf{$\sim$6-month} build.}
-                \resumeItem{Migrated a \textbf{HSM}-backed key \textbf{cold-storage} custody vault service from legacy \textbf{C\#/.NET} to a \textbf{Rust} (\texttt{axum}) drop-in replacement, serving its batch file-transfer execution API over \textbf{gRPC} to two live customers.}
-                \resumeItem{Developed a benchmarking harness in \textbf{Rust} (\texttt{criterion}) to profile cryptographic operations across the custody's \textbf{KMS} backends (\textbf{IBM} and \textbf{Luna} \textbf{HSMs}, \textbf{MPC}), tracking performance regressions in \textbf{CI}.}
+                \resumeItem{One of 3 engineers building a complete greenfield managed-custody product: a Rust orchestration layer over Ripple Custody on AWS Lambda, Step Functions, EventBridge, DynamoDB, and KMS for tier-1/2 bank clients.}
+                \resumeItem{Built and managed scalable infrastructure using AWS CDK: 35 stacks, $\sim$1,100 resources per environment, branch-scoped naming allowing concurrent ephemeral environment deployments with auto-tear-down.}
+                \resumeItem{Developed a benchmarking harness in Rust (\texttt{criterion}) to profile cryptographic operations across the custody's KMS backends (IBM and Luna HSMs, MPC), tracking performance regressions in CI.}
+                \resumeItem{Migrated a HSM-backed key cold-storage custody vault service from legacy C\#/.NET to a Rust (\texttt{axum}) drop-in replacement, serving its batch file-transfer execution API over gRPC to two live customers.}
+                \resumeItem{Owned the actors, approvals, and domains APIs: casbin-gated maker/checker quorums, per-actor KMS signing keys bound by proof-of-possession, and an event-sourced, cursor-paginated stream.}
+                \resumeItem{Architected an \href{https://github.com/duclos-cavalcanti/armada}{\underline{agentic software factory}}: a spec-driven crew of agents that plan, implement, and merge features semi-autonomously, lifting delivery $\sim$10$\times$ (15$\to$155 MRs/mo, peak 205) across the product's $\sim$6-month build.}
                 \resumeItemListEnd
 
+        \vspace{4pt}
         \resumeSubheading
             {Research Assistant}{Jul 2022 -- Oct 2022}
             {TU Munich}{Munich, Germany}
@@ -167,27 +165,19 @@
                 % \resumeItem{TensorDSE consumed reports to map a model's deployment optimally onto an available set of hardware devices.}
             \resumeItemListEnd
 
+        \vspace{4pt}
         \resumeSubheading
             {Embedded Software Engineer -- Part Time}{Aug 2021 -- Jan 2022}
             {Molabo GmbH}{Ottobrunn, Germany}
             \resumeItemListStart
                 \resumeItem{Built simulation tooling via Linux virtual CAN, raising GTest coverage 25\% on safety-critical motor-controller firmware.}
-                \resumeItem{Owned the team's Jenkins/Docker/CMake \textbf{CI} pipeline, supporting 10+ engineers.}
+                \resumeItem{Owned the team's Jenkins/Docker/CMake CI pipeline, supporting 10+ engineers.}
                 % \resumeItem{Extended the \textbf{CAN-bus} firmware update system for 18+ clients, hardening partial-update reliability.}
                 % \resumeItem{Extended the firmware update system for over 18 clients, enhancing reliability of partial updates via CAN bus.}
                 % \resumeItem{Developed robust firmware update systems, ensuring reliability for partial updates (CAN bus) across 18+ clients.}
                 % \resumeItem{Actively developed the team's CI/CD build pipeline via Jenkins, Docker, and CMake, supporting over 10+ engineers.}
             \resumeItemListEnd
-
-        \resumeSubheading
-            {Tutor (Embedded Systems Programming Lab)}{Apr 2021 -- Aug 2021}
-            {TU Munich}{Munich, Germany}
-            \resumeItemListStart
-                % \resumeItem{Mentored over 12 students on designing and developing low-level embedded FreeRTOS applications in C.}
-                % \resumeItem{Conducted 30+ sessions on best practices in data structures, concurrency, performance, and real-time scheduling.}
-                \resumeItem{Taught 30+ lab sessions to 12+ students on real-time, multi-threaded FreeRTOS development in C.}
-            \resumeItemListEnd
-    \resumeSubHeadingListEnd 
+    \resumeSubHeadingListEnd
 
 \vspace{-11pt}
 \section{Publications}
@@ -200,8 +190,8 @@
             \resumeItemListStart
                 % \resumeItem{\emph{M. Haseeb, J. Geng, \textbf{D. Duclos-Cavalcanti}, X. Hao, U. Butler, R. Mittal, S. Narayana, A. Sivaraman}}
                 % \resumeItem{\textbf{Onyx}: Novel Cloud financial exchange achieving low latency of $<=$ 250 µs, with a difference $<$ 1 µs across 1K receivers.}
-                \resumeItem{\textbf{Onyx}: cloud financial exchange delivering $\leq$\textbf{250 µs} multicast latency, within $<$ 1 µs across 1K receivers.}
-                \resumeItem{\textbf{Kernel-bypass} (\textbf{DPDK}) sustaining \textbf{175K multicast msgs/sec} at $\sim$\textbf{50\% lower latency} than AWS multicast.}
+                \resumeItem{Onyx: cloud financial exchange delivering $\leq$250 µs multicast latency, within $<$ 1 µs across 1K receivers.}
+                \resumeItem{Kernel-bypass (DPDK) sustaining 175K multicast msgs/sec at $\sim$50\% lower latency than AWS multicast.}
                 \resumeItem{Cited by researchers and engineers from Jane Street, Google and Microsoft Research.}
                 % \resumeItem{Latency-minimizing \textbf{overlay multicast tree} fanning out market data, reused bidirectionally for the inbound order path.}
                 % \resumeItem{Achieves better scalability and around 50\% lower latency than the multicast service provided by AWS. }
@@ -211,15 +201,15 @@
           \resumeItemListEnd
     \resumeSubHeadingListEnd
 
-\vspace{-12.0pt}
+\vspace{-11pt}
 \section{Projects}
     \vspace{-5.0pt}
     \resumeSubHeadingListStart
         \resumeProjectHeading
             {\href{https://github.com/duclos-cavalcanti/armada}{\textbf{Armada: Agentic Software Factory}} $|$ \emph{Multi-Agent Systems, Rust, SQLite, CLI/Daemon}}{\small{2026 -- Present}}
             \resumeItemListStart
-              \resumeItem{A \textbf{Rust} daemon (\texttt{fleetd}) owns the live fleet behind a single control-plane CLI (\texttt{fleetc}), decoupling system and interface, and confining agents' behavior. Actuates on external systems (Jira, GitLab) to drive work from tickets to merged MRs.}
-              \resumeItem{A \textbf{SQLite} ledger models the whole system as data, allowing for concurrent access with export, freeze, and rollback; ticking steadily to drive state transitions and run role-specialized agents 24/7.}
+              \resumeItem{A Rust daemon (\texttt{fleetd}) owns the live fleet behind a single control-plane CLI (\texttt{fleetc}), decoupling system and interface, and confining agents' behavior. Actuates on external systems (Jira, GitLab) to drive work from tickets to merged MRs.}
+              \resumeItem{A SQLite ledger models the whole system as data, allowing for concurrent access with export, freeze, and rollback; ticking steadily to drive state transitions and run role-specialized agents 24/7.}
             \resumeItemListEnd
 
         \vspace{-14.0pt}
@@ -237,7 +227,7 @@
             % \resumeItem{Optimally selects VMs in a cluster to form a multicast tree of depth D and fan-out F, to \textbf{minimize network latency}.}
             % \resumeItem{Deployed \textbf{UDP} probe jobs on VMs, gathering network performance data for informed heuristic selection (JSON).}
             % \resumeItem{Mitigates \textbf{straggler VMs} by probing cluster network performance to build a multicast tree of depth D, fan-out F. r}
-            \resumeItem{Mitigates \textbf{straggler VMs} by probing cluster network performance to build a multicast tree of depth D, fan-out F. Ranks candidate VMs by weighted \textbf{p90 one-way delay} and standard deviation from UDP probes.}
+            \resumeItem{Mitigates straggler VMs by probing cluster network performance to build a multicast tree of depth D, fan-out F. Ranks candidate VMs by weighted p90 one-way delay and standard deviation from UDP probes.}
             % \resumeItem{Ranks candidate VMs by weighted \textbf{p90 one-way delay} and standard deviation from UDP probes.}
             % \resumeItem{Custom heuristic matches \textbf{LemonDrop}'s \textbf{NP-hard QAP} optimizer on a 25-VM cluster: \textbf{7.7\% lower p90} and \textbf{10.6\% lower median} worst-receiver latency at a fraction of the compute.}
             % \resumeItem{Integrated Terraform for cloud state management, ZMQ for node communication, and Scipy/Numpy for data analysis.}
@@ -281,7 +271,7 @@
 
 
 % -------------------- SKILLS --------------------
-\vspace{-12.0pt}
+\vspace{-11pt}
 \section{Technical Skills}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
@@ -303,7 +293,7 @@
     }}
  \end{itemize}
 
-\vspace{-13.0pt}
+\vspace{-11pt}
 %-----------EDUCATION-----------
 \section{Education}
   \resumeSubHeadingListStart
@@ -313,7 +303,7 @@
         {M.Sc. Electrical and Computer Engineering}{Munich, Germany}
         \resumeItemListStart
             \resumeItem{M.Sc. thesis: VM Selection Heuristic for Financial Exchanges in the Cloud -- 1.0}
-            \resumeItem{Visiting Non-Deg. Grad. Student: \textbf{New York University: Courant Institute} -- M.Sc. thesis co-advisory \& Research}
+            \resumeItem{Visiting Non-Deg. Grad. Student: New York University: Courant Institute -- M.Sc. thesis co-advisory \& Research}
             % \resumeItem{Visiting Graduate Student: \textbf{New York University} (2023 -- 2024) -- Operating Systems Coursework, Research}
             % \resumeItem{M.Sc. Thesis: \textbf{Virtual Machine Selection Heuristic for Multicast Overlay Trees in the Cloud}}
             % %\resumeItem{Co-Authored Publication: \href{https://arxiv.org/abs/2402.09527}{Design and Implementation of A Scalable Financial Exchange in the Cloud}}
